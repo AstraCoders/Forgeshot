@@ -9,7 +9,7 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 /*
  * @author Lucasmellof, Lucas de Mello Freitas created on 09/09/2023
  */
-@Mixin(Window.class)
+@Mixin(value = Window.class, remap = false)
 public interface AccessorWindow {
 
 	@Accessor

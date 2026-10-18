@@ -19,7 +19,7 @@ import java.util.Optional;
 /*
  * @author Lucasmellof, Lucas de Mello Freitas created on 11/10/2026
  */
-@Mixin(ChatScreen.class)
+@Mixin(value = ChatScreen.class, remap = false)
 public class MixinChatScreen {
     @Inject(method = "handleComponentClicked", at = @At("HEAD"), cancellable = true)
     public void forgeshot$handleComponentClicked$1(
