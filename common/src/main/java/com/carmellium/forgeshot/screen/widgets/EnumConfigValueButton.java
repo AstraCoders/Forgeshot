@@ -46,7 +46,7 @@ public class EnumConfigValueButton<T extends Enum<T>> extends AbstractButton {
 	}
 
 	@Override
-	protected void extractContents(GuiGraphicsExtractor guiGraphics, int i, int i1, float v) {
+	protected void extractContents(GuiGraphicsExtractor guiGraphics) {
 		extractDefaultSprite(guiGraphics);
 		extractDefaultLabel(guiGraphics.textRendererForWidget(this, GuiGraphicsExtractor.HoveredTextEffects.NONE));
 	}
